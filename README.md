@@ -1,6 +1,6 @@
 # Vela speed dial
 
-Home screen curation for the [Vela browser]([https://github.com/fatkulnurk/com.ngambeg.vela](https://play.google.com/store/apps/details?id=com.ngambeg.vela)).
+Home screen curation for the [Vela browser](https://play.google.com/store/apps/details?id=com.ngambeg.vela).
 
 Vela ships a bundled copy of every file in this repository, and also fetches it over the network so
 the home screen can be updated without shipping an app release. This repository is the network copy.
