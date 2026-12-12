@@ -1,6 +1,6 @@
 # Vela speed dial
 
-Home screen curation for the [Vela browser](https://github.com/fatkulnurk/com.ngambeg.vela).
+Home screen curation for the [Vela browser]([https://github.com/fatkulnurk/com.ngambeg.vela](https://play.google.com/store/apps/details?id=com.ngambeg.vela)).
 
 Vela ships a bundled copy of every file in this repository, and also fetches it over the network so
 the home screen can be updated without shipping an app release. This repository is the network copy.
@@ -128,7 +128,7 @@ same file is bundled into a release.
 A new language needs changes in two places, and it only works if both land.
 
 1. In this repository, add `home_shortcuts_<tag>.json`.
-2. In the [app repository](https://github.com/fatkulnurk/com.ngambeg.vela), add the locale: the
+2. In the [app repository](https://github.com/ngambeg/com.ngambeg.vela), add the locale: the
    `AppLanguage` enum entry, the `values-<tag>/` string files, the `locales_config.xml` entry, and a
    bundled copy of the same JSON at `app/src/main/assets/home/home_shortcuts_<tag>.json`.
 
