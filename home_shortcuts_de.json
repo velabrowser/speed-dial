@@ -2,92 +2,92 @@
   "schemaVersion": 2,
   "locale": "de",
   "speedDial": [
-    { "name": "Spiegel", "url": "https://www.spiegel.de" },
-    { "name": "Amazon", "url": "https://www.amazon.de" },
-    { "name": "Kleinanzeigen", "url": "https://www.kleinanzeigen.de" },
-    { "name": "Idealo", "url": "https://www.idealo.de" }
+    { "name": "Spiegel", "url": "https://www.spiegel.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.spiegel.de.png" },
+    { "name": "Amazon", "url": "https://www.amazon.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.amazon.de.png" },
+    { "name": "Kleinanzeigen", "url": "https://www.kleinanzeigen.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.kleinanzeigen.de.png" },
+    { "name": "Idealo", "url": "https://www.idealo.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.idealo.de.png" }
   ],
   "recommended": {
-    "name": "Tagesschau",
-    "url": "https://www.tagesschau.de"
+    "name": "Feedback senden",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQqDvqpe44_arRSYczfufUZGNg0tdNvl4Nk8llinDXgBr-cQ/viewform?usp=publish-editor", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/docs.google.com.png"
   },
   "categories": [
     {
       "id": "ai",
       "name": "KI",
       "items": [
-        { "name": "ChatGPT", "url": "https://chatgpt.com" },
-        { "name": "Claude", "url": "https://claude.ai" },
-        { "name": "Gemini", "url": "https://gemini.google.com" },
-        { "name": "Copilot", "url": "https://copilot.microsoft.com" },
-        { "name": "Perplexity", "url": "https://www.perplexity.ai" },
-        { "name": "DeepSeek", "url": "https://chat.deepseek.com" },
-        { "name": "Hugging Face", "url": "https://huggingface.co" },
-        { "name": "Mistral", "url": "https://mistral.ai" },
-        { "name": "Aleph Alpha", "url": "https://aleph-alpha.com" },
-        { "name": "Grok", "url": "https://grok.com" }
+        { "name": "ChatGPT", "url": "https://chatgpt.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chatgpt.com.png" },
+        { "name": "Claude", "url": "https://claude.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/claude.ai.png" },
+        { "name": "Gemini", "url": "https://gemini.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/gemini.google.com.png" },
+        { "name": "Copilot", "url": "https://copilot.microsoft.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/copilot.microsoft.com.png" },
+        { "name": "Perplexity", "url": "https://www.perplexity.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.perplexity.ai.png" },
+        { "name": "DeepSeek", "url": "https://chat.deepseek.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chat.deepseek.com.png" },
+        { "name": "Hugging Face", "url": "https://huggingface.co", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/huggingface.co.png" },
+        { "name": "Mistral", "url": "https://mistral.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/mistral.ai.png" },
+        { "name": "Aleph Alpha", "url": "https://aleph-alpha.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/aleph-alpha.com.png" },
+        { "name": "Grok", "url": "https://grok.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/grok.com.png" }
       ]
     },
     {
       "id": "news",
       "name": "Nachrichten",
       "items": [
-        { "name": "Spiegel", "url": "https://www.spiegel.de" },
-        { "name": "Zeit", "url": "https://www.zeit.de" },
-        { "name": "FAZ", "url": "https://www.faz.net" },
-        { "name": "Süddeutsche", "url": "https://www.sueddeutsche.de" },
-        { "name": "Tagesschau", "url": "https://www.tagesschau.de" },
-        { "name": "Heise", "url": "https://www.heise.de" },
-        { "name": "Welt", "url": "https://www.welt.de" },
-        { "name": "taz", "url": "https://taz.de" },
-        { "name": "ntv", "url": "https://www.n-tv.de" }
+        { "name": "Spiegel", "url": "https://www.spiegel.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.spiegel.de.png" },
+        { "name": "Zeit", "url": "https://www.zeit.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.zeit.de.png" },
+        { "name": "FAZ", "url": "https://www.faz.net", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.faz.net.png" },
+        { "name": "Süddeutsche", "url": "https://www.sueddeutsche.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.sueddeutsche.de.png" },
+        { "name": "Tagesschau", "url": "https://www.tagesschau.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tagesschau.de.png" },
+        { "name": "Heise", "url": "https://www.heise.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.heise.de.png" },
+        { "name": "Welt", "url": "https://www.welt.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.welt.de.png" },
+        { "name": "taz", "url": "https://taz.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/taz.de.png" },
+        { "name": "ntv", "url": "https://www.n-tv.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.n-tv.de.png" }
       ]
     },
     {
       "id": "shopping",
       "name": "Einkaufen",
       "items": [
-        { "name": "Amazon.de", "url": "https://www.amazon.de" },
-        { "name": "Otto", "url": "https://www.otto.de" },
-        { "name": "Kleinanzeigen", "url": "https://www.kleinanzeigen.de" },
-        { "name": "MediaMarkt", "url": "https://www.mediamarkt.de" },
-        { "name": "Zalando", "url": "https://www.zalando.de" },
-        { "name": "eBay", "url": "https://www.ebay.de" },
-        { "name": "Saturn", "url": "https://www.saturn.de" },
-        { "name": "Lidl", "url": "https://www.lidl.de" },
-        { "name": "Idealo", "url": "https://www.idealo.de" }
+        { "name": "Amazon.de", "url": "https://www.amazon.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.amazon.de.png" },
+        { "name": "Otto", "url": "https://www.otto.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.otto.de.png" },
+        { "name": "Kleinanzeigen", "url": "https://www.kleinanzeigen.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.kleinanzeigen.de.png" },
+        { "name": "MediaMarkt", "url": "https://www.mediamarkt.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.mediamarkt.de.png" },
+        { "name": "Zalando", "url": "https://www.zalando.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.zalando.de.png" },
+        { "name": "eBay", "url": "https://www.ebay.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.ebay.de.png" },
+        { "name": "Saturn", "url": "https://www.saturn.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.saturn.de.png" },
+        { "name": "Lidl", "url": "https://www.lidl.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.lidl.de.png" },
+        { "name": "Idealo", "url": "https://www.idealo.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.idealo.de.png" }
       ]
     },
     {
       "id": "finance",
       "name": "Finanzen",
       "items": [
-        { "name": "Finanzen.net", "url": "https://www.finanzen.net" },
-        { "name": "Handelsblatt", "url": "https://www.handelsblatt.com" },
-        { "name": "Börse Frankfurt", "url": "https://www.boerse-frankfurt.de" },
-        { "name": "Onvista", "url": "https://www.onvista.de" },
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com" },
-        { "name": "Investing.com", "url": "https://www.investing.com" },
-        { "name": "TradingView", "url": "https://www.tradingview.com" },
-        { "name": "Deutsche Börse", "url": "https://www.deutsche-boerse.com" },
-        { "name": "Bundesbank", "url": "https://www.bundesbank.de" },
-        { "name": "CoinGecko", "url": "https://www.coingecko.com" }
+        { "name": "Finanzen.net", "url": "https://www.finanzen.net", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.finanzen.net.png" },
+        { "name": "Handelsblatt", "url": "https://www.handelsblatt.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.handelsblatt.com.png" },
+        { "name": "Börse Frankfurt", "url": "https://www.boerse-frankfurt.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.boerse-frankfurt.de.png" },
+        { "name": "Onvista", "url": "https://www.onvista.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.onvista.de.png" },
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/finance.yahoo.com.png" },
+        { "name": "Investing.com", "url": "https://www.investing.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.investing.com.png" },
+        { "name": "TradingView", "url": "https://www.tradingview.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tradingview.com.png" },
+        { "name": "Deutsche Börse", "url": "https://www.deutsche-boerse.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.deutsche-boerse.com.png" },
+        { "name": "Bundesbank", "url": "https://www.bundesbank.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bundesbank.de.png" },
+        { "name": "CoinGecko", "url": "https://www.coingecko.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.coingecko.com.png" }
       ]
     },
     {
       "id": "learn",
       "name": "Lernen",
       "items": [
-        { "name": "Wikipedia", "url": "https://de.wikipedia.org" },
-        { "name": "Deutsche Welle", "url": "https://learngerman.dw.com" },
-        { "name": "Coursera", "url": "https://www.coursera.org" },
-        { "name": "Duolingo", "url": "https://www.duolingo.com" },
-        { "name": "Stack Overflow", "url": "https://stackoverflow.com" },
-        { "name": "MDN", "url": "https://developer.mozilla.org" },
-        { "name": "Khan Academy", "url": "https://www.khanacademy.org" },
-        { "name": "openHPI", "url": "https://open.hpi.de" },
-        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org" },
-        { "name": "edX", "url": "https://www.edx.org" }
+        { "name": "Wikipedia", "url": "https://de.wikipedia.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/de.wikipedia.org.png" },
+        { "name": "Deutsche Welle", "url": "https://learngerman.dw.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/learngerman.dw.com.png" },
+        { "name": "Coursera", "url": "https://www.coursera.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.coursera.org.png" },
+        { "name": "Duolingo", "url": "https://www.duolingo.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.duolingo.com.png" },
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/stackoverflow.com.png" },
+        { "name": "MDN", "url": "https://developer.mozilla.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/developer.mozilla.org.png" },
+        { "name": "Khan Academy", "url": "https://www.khanacademy.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.khanacademy.org.png" },
+        { "name": "openHPI", "url": "https://open.hpi.de", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/open.hpi.de.png" },
+        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.freecodecamp.org.png" },
+        { "name": "edX", "url": "https://www.edx.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.edx.org.png" }
       ]
     }
   ]

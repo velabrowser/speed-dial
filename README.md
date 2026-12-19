@@ -59,18 +59,18 @@ fetch. Nothing in the current app reads it. Do not edit it.
   "schemaVersion": 2,
   "locale": "in",
   "speedDial": [
-    { "name": "Google", "url": "https://www.google.com" },
-    { "name": "YouTube", "url": "https://www.youtube.com" },
-    { "name": "WhatsApp", "url": "https://web.whatsapp.com" },
-    { "name": "Tokopedia", "url": "https://www.tokopedia.com" }
+    { "name": "Google", "url": "https://www.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.google.com.png" },
+    { "name": "YouTube", "url": "https://www.youtube.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.youtube.com.png" },
+    { "name": "WhatsApp", "url": "https://web.whatsapp.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/web.whatsapp.com.png" },
+    { "name": "Tokopedia", "url": "https://www.tokopedia.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tokopedia.com.png" }
   ],
-  "recommended": { "name": "Kompas", "url": "https://www.kompas.com" },
+  "recommended": { "name": "Kompas", "url": "https://www.kompas.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.kompas.com.png" },
   "categories": [
     {
       "id": "ai",
       "name": "AI",
       "items": [
-        { "name": "ChatGPT", "url": "https://chatgpt.com" }
+        { "name": "ChatGPT", "url": "https://chatgpt.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chatgpt.com.png" }
       ]
     }
   ]
@@ -86,6 +86,11 @@ fetch. Nothing in the current app reads it. Do not edit it.
 | `categories[].id` | yes | Stable identifier, same set in every file. Not rendered. |
 | `categories[].name` | yes | Rendered. Translated per language. |
 | `categories[].items` | yes | At least 8 entries. |
+| entry `icon` | yes | `https://` URL of a square PNG in [`icons/`](icons/), named `<host>.png` after the entry's host. Entries without one render a plain globe. |
+
+Every entry (`speedDial`, `recommended`, `categories[].items`) carries an `icon`. The images live in
+`icons/<host>.png` in this repository, so the network copy and the app's bundled copy reference the
+same files. Keep them small: 64 px square max, PNG optimised (a few KB each).
 
 ### Enforced at runtime by the app
 

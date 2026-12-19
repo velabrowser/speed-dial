@@ -2,94 +2,94 @@
   "schemaVersion": 2,
   "locale": "in",
   "speedDial": [
-    { "name": "Detik", "url": "https://www.detik.com" },
-    { "name": "Kompas", "url": "https://www.kompas.com" },
-    { "name": "Tokopedia", "url": "https://www.tokopedia.com" },
-    { "name": "Shopee", "url": "https://shopee.co.id" }
+    { "name": "Detik", "url": "https://www.detik.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.detik.com.png" },
+    { "name": "Kompas", "url": "https://www.kompas.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.kompas.com.png" },
+    { "name": "Tokopedia", "url": "https://www.tokopedia.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tokopedia.com.png" },
+    { "name": "Shopee", "url": "https://shopee.co.id", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/shopee.co.id.png" }
   ],
   "recommended": {
-    "name": "CNN Indonesia",
-    "url": "https://www.cnnindonesia.com"
+    "name": "Kirim masukan",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQqDvqpe44_arRSYczfufUZGNg0tdNvl4Nk8llinDXgBr-cQ/viewform?usp=publish-editor", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/docs.google.com.png"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI",
       "items": [
-        { "name": "ChatGPT", "url": "https://chatgpt.com" },
-        { "name": "Claude", "url": "https://claude.ai" },
-        { "name": "Gemini", "url": "https://gemini.google.com" },
-        { "name": "Copilot", "url": "https://copilot.microsoft.com" },
-        { "name": "Perplexity", "url": "https://www.perplexity.ai" },
-        { "name": "DeepSeek", "url": "https://chat.deepseek.com" },
-        { "name": "Hugging Face", "url": "https://huggingface.co" },
-        { "name": "Qwen", "url": "https://chat.qwen.ai" },
-        { "name": "Kimi", "url": "https://kimi.moonshot.cn" }
+        { "name": "ChatGPT", "url": "https://chatgpt.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chatgpt.com.png" },
+        { "name": "Claude", "url": "https://claude.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/claude.ai.png" },
+        { "name": "Gemini", "url": "https://gemini.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/gemini.google.com.png" },
+        { "name": "Copilot", "url": "https://copilot.microsoft.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/copilot.microsoft.com.png" },
+        { "name": "Perplexity", "url": "https://www.perplexity.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.perplexity.ai.png" },
+        { "name": "DeepSeek", "url": "https://chat.deepseek.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chat.deepseek.com.png" },
+        { "name": "Hugging Face", "url": "https://huggingface.co", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/huggingface.co.png" },
+        { "name": "Qwen", "url": "https://chat.qwen.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chat.qwen.ai.png" },
+        { "name": "Kimi", "url": "https://kimi.moonshot.cn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/kimi.moonshot.cn.png" }
       ]
     },
     {
       "id": "news",
       "name": "Berita",
       "items": [
-        { "name": "Detik", "url": "https://www.detik.com" },
-        { "name": "Kompas", "url": "https://www.kompas.com" },
-        { "name": "CNN Indonesia", "url": "https://www.cnnindonesia.com" },
-        { "name": "Tempo", "url": "https://www.tempo.co" },
-        { "name": "Kumparan", "url": "https://kumparan.com" },
-        { "name": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com" },
-        { "name": "Liputan6", "url": "https://www.liputan6.com" },
-        { "name": "Antara", "url": "https://www.antaranews.com" },
-        { "name": "Tribun News", "url": "https://www.tribunnews.com" },
-        { "name": "Suara", "url": "https://www.suara.com" }
+        { "name": "Detik", "url": "https://www.detik.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.detik.com.png" },
+        { "name": "Kompas", "url": "https://www.kompas.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.kompas.com.png" },
+        { "name": "CNN Indonesia", "url": "https://www.cnnindonesia.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.cnnindonesia.com.png" },
+        { "name": "Tempo", "url": "https://www.tempo.co", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tempo.co.png" },
+        { "name": "Kumparan", "url": "https://kumparan.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/kumparan.com.png" },
+        { "name": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.cnbcindonesia.com.png" },
+        { "name": "Liputan6", "url": "https://www.liputan6.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.liputan6.com.png" },
+        { "name": "Antara", "url": "https://www.antaranews.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.antaranews.com.png" },
+        { "name": "Tribun News", "url": "https://www.tribunnews.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tribunnews.com.png" },
+        { "name": "Suara", "url": "https://www.suara.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.suara.com.png" }
       ]
     },
     {
       "id": "shopping",
       "name": "Belanja",
       "items": [
-        { "name": "Tokopedia", "url": "https://www.tokopedia.com" },
-        { "name": "Shopee", "url": "https://shopee.co.id" },
-        { "name": "Bukalapak", "url": "https://www.bukalapak.com" },
-        { "name": "Lazada", "url": "https://www.lazada.co.id" },
-        { "name": "Blibli", "url": "https://www.blibli.com" },
-        { "name": "Zalora", "url": "https://www.zalora.co.id" },
-        { "name": "Bhinneka", "url": "https://www.bhinneka.com" },
-        { "name": "Sociolla", "url": "https://www.sociolla.com" },
-        { "name": "Matahari", "url": "https://www.matahari.com" },
-        { "name": "IKEA Indonesia", "url": "https://www.ikea.co.id" }
+        { "name": "Tokopedia", "url": "https://www.tokopedia.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tokopedia.com.png" },
+        { "name": "Shopee", "url": "https://shopee.co.id", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/shopee.co.id.png" },
+        { "name": "Bukalapak", "url": "https://www.bukalapak.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bukalapak.com.png" },
+        { "name": "Lazada", "url": "https://www.lazada.co.id", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.lazada.co.id.png" },
+        { "name": "Blibli", "url": "https://www.blibli.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.blibli.com.png" },
+        { "name": "Zalora", "url": "https://www.zalora.co.id", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.zalora.co.id.png" },
+        { "name": "Bhinneka", "url": "https://www.bhinneka.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bhinneka.com.png" },
+        { "name": "Sociolla", "url": "https://www.sociolla.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.sociolla.com.png" },
+        { "name": "Matahari", "url": "https://www.matahari.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.matahari.com.png" },
+        { "name": "IKEA Indonesia", "url": "https://www.ikea.co.id", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.ikea.co.id.png" }
       ]
     },
     {
       "id": "finance",
       "name": "Keuangan",
       "items": [
-        { "name": "IDX", "url": "https://www.idx.co.id" },
-        { "name": "OJK", "url": "https://www.ojk.go.id" },
-        { "name": "Bank Indonesia", "url": "https://www.bi.go.id" },
-        { "name": "Bareksa", "url": "https://www.bareksa.com" },
-        { "name": "Bibit", "url": "https://bibit.id" },
-        { "name": "Ajaib", "url": "https://ajaib.co.id" },
-        { "name": "Stockbit", "url": "https://stockbit.com" },
-        { "name": "Kontan", "url": "https://www.kontan.co.id" },
-        { "name": "Investing.com", "url": "https://www.investing.com" },
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com" }
+        { "name": "IDX", "url": "https://www.idx.co.id", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.idx.co.id.png" },
+        { "name": "OJK", "url": "https://www.ojk.go.id", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.ojk.go.id.png" },
+        { "name": "Bank Indonesia", "url": "https://www.bi.go.id", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bi.go.id.png" },
+        { "name": "Bareksa", "url": "https://www.bareksa.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bareksa.com.png" },
+        { "name": "Bibit", "url": "https://bibit.id", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/bibit.id.png" },
+        { "name": "Ajaib", "url": "https://ajaib.co.id", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/ajaib.co.id.png" },
+        { "name": "Stockbit", "url": "https://stockbit.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/stockbit.com.png" },
+        { "name": "Kontan", "url": "https://www.kontan.co.id", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.kontan.co.id.png" },
+        { "name": "Investing.com", "url": "https://www.investing.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.investing.com.png" },
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/finance.yahoo.com.png" }
       ]
     },
     {
       "id": "learn",
       "name": "Belajar",
       "items": [
-        { "name": "Wikipedia", "url": "https://id.wikipedia.org" },
-        { "name": "Ruangguru", "url": "https://www.ruangguru.com" },
-        { "name": "Zenius", "url": "https://www.zenius.net" },
-        { "name": "Duolingo", "url": "https://www.duolingo.com" },
-        { "name": "Dicoding", "url": "https://www.dicoding.com" },
-        { "name": "Khan Academy", "url": "https://www.khanacademy.org" },
-        { "name": "Coursera", "url": "https://www.coursera.org" },
-        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org" },
-        { "name": "MDN", "url": "https://developer.mozilla.org" },
-        { "name": "GitHub", "url": "https://github.com" },
-        { "name": "Stack Overflow", "url": "https://stackoverflow.com" }
+        { "name": "Wikipedia", "url": "https://id.wikipedia.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/id.wikipedia.org.png" },
+        { "name": "Ruangguru", "url": "https://www.ruangguru.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.ruangguru.com.png" },
+        { "name": "Zenius", "url": "https://www.zenius.net", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.zenius.net.png" },
+        { "name": "Duolingo", "url": "https://www.duolingo.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.duolingo.com.png" },
+        { "name": "Dicoding", "url": "https://www.dicoding.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.dicoding.com.png" },
+        { "name": "Khan Academy", "url": "https://www.khanacademy.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.khanacademy.org.png" },
+        { "name": "Coursera", "url": "https://www.coursera.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.coursera.org.png" },
+        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.freecodecamp.org.png" },
+        { "name": "MDN", "url": "https://developer.mozilla.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/developer.mozilla.org.png" },
+        { "name": "GitHub", "url": "https://github.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/github.com.png" },
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/stackoverflow.com.png" }
       ]
     }
   ]

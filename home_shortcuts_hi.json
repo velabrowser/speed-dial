@@ -2,94 +2,94 @@
   "schemaVersion": 2,
   "locale": "hi",
   "speedDial": [
-    { "name": "Flipkart", "url": "https://www.flipkart.com" },
-    { "name": "IRCTC", "url": "https://www.irctc.co.in" },
-    { "name": "Aaj Tak", "url": "https://www.aajtak.in" },
-    { "name": "Myntra", "url": "https://www.myntra.com" }
+    { "name": "Flipkart", "url": "https://www.flipkart.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.flipkart.com.png" },
+    { "name": "IRCTC", "url": "https://www.irctc.co.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.irctc.co.in.png" },
+    { "name": "Aaj Tak", "url": "https://www.aajtak.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.aajtak.in.png" },
+    { "name": "Myntra", "url": "https://www.myntra.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.myntra.com.png" }
   ],
   "recommended": {
-    "name": "NDTV India",
-    "url": "https://ndtv.in"
+    "name": "फ़ीडबैक भेजें",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQqDvqpe44_arRSYczfufUZGNg0tdNvl4Nk8llinDXgBr-cQ/viewform?usp=publish-editor", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/docs.google.com.png"
   },
   "categories": [
     {
       "id": "ai",
       "name": "एआई",
       "items": [
-        { "name": "ChatGPT", "url": "https://chatgpt.com" },
-        { "name": "Claude", "url": "https://claude.ai" },
-        { "name": "Gemini", "url": "https://gemini.google.com" },
-        { "name": "Copilot", "url": "https://copilot.microsoft.com" },
-        { "name": "Perplexity", "url": "https://www.perplexity.ai" },
-        { "name": "DeepSeek", "url": "https://chat.deepseek.com" },
-        { "name": "Hugging Face", "url": "https://huggingface.co" },
-        { "name": "Krutrim", "url": "https://www.olakrutrim.com" },
-        { "name": "Bhashini", "url": "https://bhashini.gov.in" },
-        { "name": "Grok", "url": "https://grok.com" }
+        { "name": "ChatGPT", "url": "https://chatgpt.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chatgpt.com.png" },
+        { "name": "Claude", "url": "https://claude.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/claude.ai.png" },
+        { "name": "Gemini", "url": "https://gemini.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/gemini.google.com.png" },
+        { "name": "Copilot", "url": "https://copilot.microsoft.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/copilot.microsoft.com.png" },
+        { "name": "Perplexity", "url": "https://www.perplexity.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.perplexity.ai.png" },
+        { "name": "DeepSeek", "url": "https://chat.deepseek.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chat.deepseek.com.png" },
+        { "name": "Hugging Face", "url": "https://huggingface.co", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/huggingface.co.png" },
+        { "name": "Krutrim", "url": "https://www.olakrutrim.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.olakrutrim.com.png" },
+        { "name": "Bhashini", "url": "https://bhashini.gov.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/bhashini.gov.in.png" },
+        { "name": "Grok", "url": "https://grok.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/grok.com.png" }
       ]
     },
     {
       "id": "news",
       "name": "समाचार",
       "items": [
-        { "name": "NDTV India", "url": "https://ndtv.in" },
-        { "name": "आज तक", "url": "https://www.aajtak.in" },
-        { "name": "दैनिक भास्कर", "url": "https://www.bhaskar.com" },
-        { "name": "अमर उजाला", "url": "https://www.amarujala.com" },
-        { "name": "हिन्दुस्तान", "url": "https://www.livehindustan.com" },
-        { "name": "BBC हिंदी", "url": "https://www.bbc.com/hindi" },
-        { "name": "ज़ी न्यूज़", "url": "https://zeenews.india.com" },
-        { "name": "नवभारत टाइम्स", "url": "https://navbharattimes.indiatimes.com" },
-        { "name": "इंडिया टीवी", "url": "https://www.indiatv.in" },
-        { "name": "The Indian Express", "url": "https://indianexpress.com" }
+        { "name": "NDTV India", "url": "https://ndtv.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/ndtv.in.png" },
+        { "name": "आज तक", "url": "https://www.aajtak.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.aajtak.in.png" },
+        { "name": "दैनिक भास्कर", "url": "https://www.bhaskar.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bhaskar.com.png" },
+        { "name": "अमर उजाला", "url": "https://www.amarujala.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.amarujala.com.png" },
+        { "name": "हिन्दुस्तान", "url": "https://www.livehindustan.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.livehindustan.com.png" },
+        { "name": "BBC हिंदी", "url": "https://www.bbc.com/hindi", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bbc.com.png" },
+        { "name": "ज़ी न्यूज़", "url": "https://zeenews.india.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/zeenews.india.com.png" },
+        { "name": "नवभारत टाइम्स", "url": "https://navbharattimes.indiatimes.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/navbharattimes.indiatimes.com.png" },
+        { "name": "इंडिया टीवी", "url": "https://www.indiatv.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.indiatv.in.png" },
+        { "name": "The Indian Express", "url": "https://indianexpress.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/indianexpress.com.png" }
       ]
     },
     {
       "id": "shopping",
       "name": "शॉपिंग",
       "items": [
-        { "name": "Flipkart", "url": "https://www.flipkart.com" },
-        { "name": "Amazon India", "url": "https://www.amazon.in" },
-        { "name": "Myntra", "url": "https://www.myntra.com" },
-        { "name": "Snapdeal", "url": "https://www.snapdeal.com" },
-        { "name": "Meesho", "url": "https://www.meesho.com" },
-        { "name": "AJIO", "url": "https://www.ajio.com" },
-        { "name": "Nykaa", "url": "https://www.nykaa.com" },
-        { "name": "Tata CLiQ", "url": "https://www.tatacliq.com" },
-        { "name": "FirstCry", "url": "https://www.firstcry.com" }
+        { "name": "Flipkart", "url": "https://www.flipkart.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.flipkart.com.png" },
+        { "name": "Amazon India", "url": "https://www.amazon.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.amazon.in.png" },
+        { "name": "Myntra", "url": "https://www.myntra.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.myntra.com.png" },
+        { "name": "Snapdeal", "url": "https://www.snapdeal.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.snapdeal.com.png" },
+        { "name": "Meesho", "url": "https://www.meesho.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.meesho.com.png" },
+        { "name": "AJIO", "url": "https://www.ajio.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.ajio.com.png" },
+        { "name": "Nykaa", "url": "https://www.nykaa.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.nykaa.com.png" },
+        { "name": "Tata CLiQ", "url": "https://www.tatacliq.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tatacliq.com.png" },
+        { "name": "FirstCry", "url": "https://www.firstcry.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.firstcry.com.png" }
       ]
     },
     {
       "id": "finance",
       "name": "वित्त",
       "items": [
-        { "name": "Moneycontrol", "url": "https://www.moneycontrol.com" },
-        { "name": "Economic Times", "url": "https://economictimes.indiatimes.com" },
-        { "name": "NSE India", "url": "https://www.nseindia.com" },
-        { "name": "BSE India", "url": "https://www.bseindia.com" },
-        { "name": "Groww", "url": "https://groww.in" },
-        { "name": "Zerodha", "url": "https://zerodha.com" },
-        { "name": "ET Money", "url": "https://www.etmoney.com" },
-        { "name": "ClearTax", "url": "https://cleartax.in" },
-        { "name": "CoinDCX", "url": "https://coindcx.com" },
-        { "name": "RBI", "url": "https://www.rbi.org.in" }
+        { "name": "Moneycontrol", "url": "https://www.moneycontrol.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.moneycontrol.com.png" },
+        { "name": "Economic Times", "url": "https://economictimes.indiatimes.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/economictimes.indiatimes.com.png" },
+        { "name": "NSE India", "url": "https://www.nseindia.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.nseindia.com.png" },
+        { "name": "BSE India", "url": "https://www.bseindia.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bseindia.com.png" },
+        { "name": "Groww", "url": "https://groww.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/groww.in.png" },
+        { "name": "Zerodha", "url": "https://zerodha.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/zerodha.com.png" },
+        { "name": "ET Money", "url": "https://www.etmoney.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.etmoney.com.png" },
+        { "name": "ClearTax", "url": "https://cleartax.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/cleartax.in.png" },
+        { "name": "CoinDCX", "url": "https://coindcx.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/coindcx.com.png" },
+        { "name": "RBI", "url": "https://www.rbi.org.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.rbi.org.in.png" }
       ]
     },
     {
       "id": "learn",
       "name": "शिक्षा",
       "items": [
-        { "name": "विकिपीडिया", "url": "https://hi.wikipedia.org" },
-        { "name": "NPTEL", "url": "https://nptel.ac.in" },
-        { "name": "SWAYAM", "url": "https://swayam.gov.in" },
-        { "name": "DIKSHA", "url": "https://diksha.gov.in" },
-        { "name": "Byju's", "url": "https://byjus.com" },
-        { "name": "Unacademy", "url": "https://unacademy.com" },
-        { "name": "खान अकादमी", "url": "https://hi.khanacademy.org" },
-        { "name": "Duolingo", "url": "https://www.duolingo.com" },
-        { "name": "Coursera", "url": "https://www.coursera.org" },
-        { "name": "Stack Overflow", "url": "https://stackoverflow.com" },
-        { "name": "MDN", "url": "https://developer.mozilla.org" }
+        { "name": "विकिपीडिया", "url": "https://hi.wikipedia.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/hi.wikipedia.org.png" },
+        { "name": "NPTEL", "url": "https://nptel.ac.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/nptel.ac.in.png" },
+        { "name": "SWAYAM", "url": "https://swayam.gov.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/swayam.gov.in.png" },
+        { "name": "DIKSHA", "url": "https://diksha.gov.in", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/diksha.gov.in.png" },
+        { "name": "Byju's", "url": "https://byjus.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/byjus.com.png" },
+        { "name": "Unacademy", "url": "https://unacademy.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/unacademy.com.png" },
+        { "name": "खान अकादमी", "url": "https://hi.khanacademy.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/hi.khanacademy.org.png" },
+        { "name": "Duolingo", "url": "https://www.duolingo.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.duolingo.com.png" },
+        { "name": "Coursera", "url": "https://www.coursera.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.coursera.org.png" },
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/stackoverflow.com.png" },
+        { "name": "MDN", "url": "https://developer.mozilla.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/developer.mozilla.org.png" }
       ]
     }
   ]

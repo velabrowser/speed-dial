@@ -2,98 +2,98 @@
   "schemaVersion": 2,
   "locale": "zh",
   "speedDial": [
-    { "name": "Baidu", "url": "https://www.baidu.com" },
-    { "name": "Weibo", "url": "https://weibo.com" },
-    { "name": "Bilibili", "url": "https://www.bilibili.com" },
-    { "name": "Taobao", "url": "https://www.taobao.com" }
+    { "name": "Baidu", "url": "https://www.baidu.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.baidu.com.png" },
+    { "name": "Weibo", "url": "https://weibo.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/weibo.com.png" },
+    { "name": "Bilibili", "url": "https://www.bilibili.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bilibili.com.png" },
+    { "name": "Taobao", "url": "https://www.taobao.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.taobao.com.png" }
   ],
   "recommended": {
-    "name": "Zhihu",
-    "url": "https://www.zhihu.com"
+    "name": "发送反馈",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQqDvqpe44_arRSYczfufUZGNg0tdNvl4Nk8llinDXgBr-cQ/viewform?usp=publish-editor", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/docs.google.com.png"
   },
   "categories": [
     {
       "id": "ai",
       "name": "人工智能",
       "items": [
-        { "name": "ChatGPT", "url": "https://chatgpt.com" },
-        { "name": "Claude", "url": "https://claude.ai" },
-        { "name": "Gemini", "url": "https://gemini.google.com" },
-        { "name": "Copilot", "url": "https://copilot.microsoft.com" },
-        { "name": "Perplexity", "url": "https://www.perplexity.ai" },
-        { "name": "DeepSeek", "url": "https://chat.deepseek.com" },
-        { "name": "Hugging Face", "url": "https://huggingface.co" },
-        { "name": "Doubao", "url": "https://www.doubao.com" },
-        { "name": "Kimi", "url": "https://kimi.moonshot.cn" },
-        { "name": "Qwen", "url": "https://chat.qwen.ai" },
-        { "name": "Zhipu GLM", "url": "https://chatglm.cn" },
-        { "name": "Ernie", "url": "https://yiyan.baidu.com" }
+        { "name": "ChatGPT", "url": "https://chatgpt.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chatgpt.com.png" },
+        { "name": "Claude", "url": "https://claude.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/claude.ai.png" },
+        { "name": "Gemini", "url": "https://gemini.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/gemini.google.com.png" },
+        { "name": "Copilot", "url": "https://copilot.microsoft.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/copilot.microsoft.com.png" },
+        { "name": "Perplexity", "url": "https://www.perplexity.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.perplexity.ai.png" },
+        { "name": "DeepSeek", "url": "https://chat.deepseek.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chat.deepseek.com.png" },
+        { "name": "Hugging Face", "url": "https://huggingface.co", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/huggingface.co.png" },
+        { "name": "Doubao", "url": "https://www.doubao.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.doubao.com.png" },
+        { "name": "Kimi", "url": "https://kimi.moonshot.cn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/kimi.moonshot.cn.png" },
+        { "name": "Qwen", "url": "https://chat.qwen.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chat.qwen.ai.png" },
+        { "name": "Zhipu GLM", "url": "https://chatglm.cn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chatglm.cn.png" },
+        { "name": "Ernie", "url": "https://yiyan.baidu.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/yiyan.baidu.com.png" }
       ]
     },
     {
       "id": "news",
       "name": "新闻",
       "items": [
-        { "name": "新浪新闻", "url": "https://news.sina.com.cn" },
-        { "name": "腾讯新闻", "url": "https://news.qq.com" },
-        { "name": "网易新闻", "url": "https://news.163.com" },
-        { "name": "澎湃新闻", "url": "https://www.thepaper.cn" },
-        { "name": "新华网", "url": "https://www.xinhuanet.com" },
-        { "name": "财新网", "url": "https://www.caixin.com" },
-        { "name": "央视网", "url": "https://www.cctv.com" },
-        { "name": "中国新闻网", "url": "https://www.chinanews.com.cn" },
-        { "name": "界面新闻", "url": "https://www.jiemian.com" },
-        { "name": "环球网", "url": "https://www.huanqiu.com" }
+        { "name": "新浪新闻", "url": "https://news.sina.com.cn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/news.sina.com.cn.png" },
+        { "name": "腾讯新闻", "url": "https://news.qq.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/news.qq.com.png" },
+        { "name": "网易新闻", "url": "https://news.163.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/news.163.com.png" },
+        { "name": "澎湃新闻", "url": "https://www.thepaper.cn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.thepaper.cn.png" },
+        { "name": "新华网", "url": "https://www.xinhuanet.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.xinhuanet.com.png" },
+        { "name": "财新网", "url": "https://www.caixin.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.caixin.com.png" },
+        { "name": "央视网", "url": "https://www.cctv.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.cctv.com.png" },
+        { "name": "中国新闻网", "url": "https://www.chinanews.com.cn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.chinanews.com.cn.png" },
+        { "name": "界面新闻", "url": "https://www.jiemian.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.jiemian.com.png" },
+        { "name": "环球网", "url": "https://www.huanqiu.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.huanqiu.com.png" }
       ]
     },
     {
       "id": "shopping",
       "name": "购物",
       "items": [
-        { "name": "淘宝", "url": "https://www.taobao.com" },
-        { "name": "京东", "url": "https://www.jd.com" },
-        { "name": "拼多多", "url": "https://www.pinduoduo.com" },
-        { "name": "天猫", "url": "https://www.tmall.com" },
-        { "name": "苏宁易购", "url": "https://www.suning.com" },
-        { "name": "唯品会", "url": "https://www.vip.com" },
-        { "name": "闲鱼", "url": "https://www.goofish.com" },
-        { "name": "1688", "url": "https://www.1688.com" },
-        { "name": "小红书", "url": "https://www.xiaohongshu.com" },
-        { "name": "抖音", "url": "https://www.douyin.com" }
+        { "name": "淘宝", "url": "https://www.taobao.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.taobao.com.png" },
+        { "name": "京东", "url": "https://www.jd.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.jd.com.png" },
+        { "name": "拼多多", "url": "https://www.pinduoduo.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.pinduoduo.com.png" },
+        { "name": "天猫", "url": "https://www.tmall.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tmall.com.png" },
+        { "name": "苏宁易购", "url": "https://www.suning.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.suning.com.png" },
+        { "name": "唯品会", "url": "https://www.vip.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.vip.com.png" },
+        { "name": "闲鱼", "url": "https://www.goofish.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.goofish.com.png" },
+        { "name": "1688", "url": "https://www.1688.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.1688.com.png" },
+        { "name": "小红书", "url": "https://www.xiaohongshu.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.xiaohongshu.com.png" },
+        { "name": "抖音", "url": "https://www.douyin.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.douyin.com.png" }
       ]
     },
     {
       "id": "finance",
       "name": "财经",
       "items": [
-        { "name": "东方财富", "url": "https://www.eastmoney.com" },
-        { "name": "雪球", "url": "https://xueqiu.com" },
-        { "name": "新浪财经", "url": "https://finance.sina.com.cn" },
-        { "name": "同花顺", "url": "https://www.10jqka.com.cn" },
-        { "name": "和讯网", "url": "https://www.hexun.com" },
-        { "name": "证券时报", "url": "https://www.stcn.com" },
-        { "name": "中国证券网", "url": "https://www.cnstock.com" },
-        { "name": "第一财经", "url": "https://www.yicai.com" },
-        { "name": "华尔街见闻", "url": "https://wallstreetcn.com" },
-        { "name": "金融界", "url": "https://www.jrj.com.cn" }
+        { "name": "东方财富", "url": "https://www.eastmoney.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.eastmoney.com.png" },
+        { "name": "雪球", "url": "https://xueqiu.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/xueqiu.com.png" },
+        { "name": "新浪财经", "url": "https://finance.sina.com.cn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/finance.sina.com.cn.png" },
+        { "name": "同花顺", "url": "https://www.10jqka.com.cn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.10jqka.com.cn.png" },
+        { "name": "和讯网", "url": "https://www.hexun.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.hexun.com.png" },
+        { "name": "证券时报", "url": "https://www.stcn.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.stcn.com.png" },
+        { "name": "中国证券网", "url": "https://www.cnstock.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.cnstock.com.png" },
+        { "name": "第一财经", "url": "https://www.yicai.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.yicai.com.png" },
+        { "name": "华尔街见闻", "url": "https://wallstreetcn.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/wallstreetcn.com.png" },
+        { "name": "金融界", "url": "https://www.jrj.com.cn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.jrj.com.cn.png" }
       ]
     },
     {
       "id": "learn",
       "name": "学习",
       "items": [
-        { "name": "知乎", "url": "https://www.zhihu.com" },
-        { "name": "Bilibili", "url": "https://www.bilibili.com" },
-        { "name": "中国大学MOOC", "url": "https://www.icourse163.org" },
-        { "name": "维基百科", "url": "https://zh.wikipedia.org" },
-        { "name": "Duolingo", "url": "https://www.duolingo.com" },
-        { "name": "Coursera", "url": "https://www.coursera.org" },
-        { "name": "MDN", "url": "https://developer.mozilla.org" },
-        { "name": "Stack Overflow", "url": "https://stackoverflow.com" },
-        { "name": "GitHub", "url": "https://github.com" },
-        { "name": "网易公开课", "url": "https://open.163.com" },
-        { "name": "学堂在线", "url": "https://www.xuetangx.com" },
-        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org" }
+        { "name": "知乎", "url": "https://www.zhihu.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.zhihu.com.png" },
+        { "name": "Bilibili", "url": "https://www.bilibili.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bilibili.com.png" },
+        { "name": "中国大学MOOC", "url": "https://www.icourse163.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.icourse163.org.png" },
+        { "name": "维基百科", "url": "https://zh.wikipedia.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/zh.wikipedia.org.png" },
+        { "name": "Duolingo", "url": "https://www.duolingo.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.duolingo.com.png" },
+        { "name": "Coursera", "url": "https://www.coursera.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.coursera.org.png" },
+        { "name": "MDN", "url": "https://developer.mozilla.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/developer.mozilla.org.png" },
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/stackoverflow.com.png" },
+        { "name": "GitHub", "url": "https://github.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/github.com.png" },
+        { "name": "网易公开课", "url": "https://open.163.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/open.163.com.png" },
+        { "name": "学堂在线", "url": "https://www.xuetangx.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.xuetangx.com.png" },
+        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.freecodecamp.org.png" }
       ]
     }
   ]

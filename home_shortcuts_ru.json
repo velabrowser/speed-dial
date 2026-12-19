@@ -2,91 +2,91 @@
   "schemaVersion": 2,
   "locale": "ru",
   "speedDial": [
-    { "name": "Яндекс", "url": "https://yandex.ru" },
-    { "name": "ВКонтакте", "url": "https://vk.com" },
-    { "name": "Ozon", "url": "https://www.ozon.ru" },
-    { "name": "Wildberries", "url": "https://www.wildberries.ru" }
+    { "name": "Яндекс", "url": "https://yandex.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/yandex.ru.png" },
+    { "name": "ВКонтакте", "url": "https://vk.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/vk.com.png" },
+    { "name": "Ozon", "url": "https://www.ozon.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.ozon.ru.png" },
+    { "name": "Wildberries", "url": "https://www.wildberries.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.wildberries.ru.png" }
   ],
   "recommended": {
-    "name": "Кинопоиск",
-    "url": "https://www.kinopoisk.ru"
+    "name": "Отправить отзыв",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQqDvqpe44_arRSYczfufUZGNg0tdNvl4Nk8llinDXgBr-cQ/viewform?usp=publish-editor", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/docs.google.com.png"
   },
   "categories": [
     {
       "id": "ai",
       "name": "ИИ",
       "items": [
-        { "name": "ChatGPT", "url": "https://chatgpt.com" },
-        { "name": "Claude", "url": "https://claude.ai" },
-        { "name": "Gemini", "url": "https://gemini.google.com" },
-        { "name": "Copilot", "url": "https://copilot.microsoft.com" },
-        { "name": "Perplexity", "url": "https://www.perplexity.ai" },
-        { "name": "DeepSeek", "url": "https://chat.deepseek.com" },
-        { "name": "Hugging Face", "url": "https://huggingface.co" },
-        { "name": "Алиса", "url": "https://alice.yandex.ru" },
-        { "name": "Mistral", "url": "https://mistral.ai" },
-        { "name": "Grok", "url": "https://grok.com" }
+        { "name": "ChatGPT", "url": "https://chatgpt.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chatgpt.com.png" },
+        { "name": "Claude", "url": "https://claude.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/claude.ai.png" },
+        { "name": "Gemini", "url": "https://gemini.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/gemini.google.com.png" },
+        { "name": "Copilot", "url": "https://copilot.microsoft.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/copilot.microsoft.com.png" },
+        { "name": "Perplexity", "url": "https://www.perplexity.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.perplexity.ai.png" },
+        { "name": "DeepSeek", "url": "https://chat.deepseek.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chat.deepseek.com.png" },
+        { "name": "Hugging Face", "url": "https://huggingface.co", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/huggingface.co.png" },
+        { "name": "Алиса", "url": "https://alice.yandex.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/alice.yandex.ru.png" },
+        { "name": "Mistral", "url": "https://mistral.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/mistral.ai.png" },
+        { "name": "Grok", "url": "https://grok.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/grok.com.png" }
       ]
     },
     {
       "id": "news",
       "name": "Новости",
       "items": [
-        { "name": "РИА Новости", "url": "https://ria.ru" },
-        { "name": "ТАСС", "url": "https://tass.ru" },
-        { "name": "РБК", "url": "https://www.rbc.ru" },
-        { "name": "Lenta.ru", "url": "https://lenta.ru" },
-        { "name": "Коммерсантъ", "url": "https://www.kommersant.ru" },
-        { "name": "Meduza", "url": "https://meduza.io" },
-        { "name": "Газета.ru", "url": "https://www.gazeta.ru" },
-        { "name": "Интерфакс", "url": "https://www.interfax.ru" },
-        { "name": "Ведомости", "url": "https://www.vedomosti.ru" }
+        { "name": "РИА Новости", "url": "https://ria.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/ria.ru.png" },
+        { "name": "ТАСС", "url": "https://tass.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/tass.ru.png" },
+        { "name": "РБК", "url": "https://www.rbc.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.rbc.ru.png" },
+        { "name": "Lenta.ru", "url": "https://lenta.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/lenta.ru.png" },
+        { "name": "Коммерсантъ", "url": "https://www.kommersant.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.kommersant.ru.png" },
+        { "name": "Meduza", "url": "https://meduza.io", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/meduza.io.png" },
+        { "name": "Газета.ru", "url": "https://www.gazeta.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.gazeta.ru.png" },
+        { "name": "Интерфакс", "url": "https://www.interfax.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.interfax.ru.png" },
+        { "name": "Ведомости", "url": "https://www.vedomosti.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.vedomosti.ru.png" }
       ]
     },
     {
       "id": "shopping",
       "name": "Покупки",
       "items": [
-        { "name": "Ozon", "url": "https://www.ozon.ru" },
-        { "name": "Wildberries", "url": "https://www.wildberries.ru" },
-        { "name": "Яндекс Маркет", "url": "https://market.yandex.ru" },
-        { "name": "Авито", "url": "https://www.avito.ru" },
-        { "name": "AliExpress", "url": "https://www.aliexpress.com" },
-        { "name": "Lamoda", "url": "https://www.lamoda.ru" },
-        { "name": "DNS", "url": "https://www.dns-shop.ru" },
-        { "name": "М.Видео", "url": "https://www.mvideo.ru" },
-        { "name": "Ситилинк", "url": "https://www.citilink.ru" }
+        { "name": "Ozon", "url": "https://www.ozon.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.ozon.ru.png" },
+        { "name": "Wildberries", "url": "https://www.wildberries.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.wildberries.ru.png" },
+        { "name": "Яндекс Маркет", "url": "https://market.yandex.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/market.yandex.ru.png" },
+        { "name": "Авито", "url": "https://www.avito.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.avito.ru.png" },
+        { "name": "AliExpress", "url": "https://www.aliexpress.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.aliexpress.com.png" },
+        { "name": "Lamoda", "url": "https://www.lamoda.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.lamoda.ru.png" },
+        { "name": "DNS", "url": "https://www.dns-shop.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.dns-shop.ru.png" },
+        { "name": "М.Видео", "url": "https://www.mvideo.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.mvideo.ru.png" },
+        { "name": "Ситилинк", "url": "https://www.citilink.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.citilink.ru.png" }
       ]
     },
     {
       "id": "finance",
       "name": "Финансы",
       "items": [
-        { "name": "Московская биржа", "url": "https://www.moex.com" },
-        { "name": "Банк России", "url": "https://www.cbr.ru" },
-        { "name": "Investing.com", "url": "https://www.investing.com" },
-        { "name": "TradingView", "url": "https://www.tradingview.com" },
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com" },
-        { "name": "Сбербанк", "url": "https://www.sberbank.ru" },
-        { "name": "Т-Банк", "url": "https://www.tbank.ru" },
-        { "name": "Финам", "url": "https://www.finam.ru" },
-        { "name": "CoinGecko", "url": "https://www.coingecko.com" }
+        { "name": "Московская биржа", "url": "https://www.moex.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.moex.com.png" },
+        { "name": "Банк России", "url": "https://www.cbr.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.cbr.ru.png" },
+        { "name": "Investing.com", "url": "https://www.investing.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.investing.com.png" },
+        { "name": "TradingView", "url": "https://www.tradingview.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tradingview.com.png" },
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/finance.yahoo.com.png" },
+        { "name": "Сбербанк", "url": "https://www.sberbank.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.sberbank.ru.png" },
+        { "name": "Т-Банк", "url": "https://www.tbank.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tbank.ru.png" },
+        { "name": "Финам", "url": "https://www.finam.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.finam.ru.png" },
+        { "name": "CoinGecko", "url": "https://www.coingecko.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.coingecko.com.png" }
       ]
     },
     {
       "id": "learn",
       "name": "Обучение",
       "items": [
-        { "name": "Википедия", "url": "https://ru.wikipedia.org" },
-        { "name": "Stepik", "url": "https://stepik.org" },
-        { "name": "Skillbox", "url": "https://skillbox.ru" },
-        { "name": "Coursera", "url": "https://www.coursera.org" },
-        { "name": "Duolingo", "url": "https://www.duolingo.com" },
-        { "name": "Stack Overflow", "url": "https://stackoverflow.com" },
-        { "name": "MDN", "url": "https://developer.mozilla.org" },
-        { "name": "Khan Academy", "url": "https://www.khanacademy.org" },
-        { "name": "Арзамас", "url": "https://arzamas.academy" },
-        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org" }
+        { "name": "Википедия", "url": "https://ru.wikipedia.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/ru.wikipedia.org.png" },
+        { "name": "Stepik", "url": "https://stepik.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/stepik.org.png" },
+        { "name": "Skillbox", "url": "https://skillbox.ru", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/skillbox.ru.png" },
+        { "name": "Coursera", "url": "https://www.coursera.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.coursera.org.png" },
+        { "name": "Duolingo", "url": "https://www.duolingo.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.duolingo.com.png" },
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/stackoverflow.com.png" },
+        { "name": "MDN", "url": "https://developer.mozilla.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/developer.mozilla.org.png" },
+        { "name": "Khan Academy", "url": "https://www.khanacademy.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.khanacademy.org.png" },
+        { "name": "Арзамас", "url": "https://arzamas.academy", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/arzamas.academy.png" },
+        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.freecodecamp.org.png" }
       ]
     }
   ]

@@ -2,94 +2,94 @@
   "schemaVersion": 2,
   "locale": "vi",
   "speedDial": [
-    { "name": "VnExpress", "url": "https://vnexpress.net" },
-    { "name": "Tuoi Tre", "url": "https://tuoitre.vn" },
-    { "name": "Shopee", "url": "https://shopee.vn" },
-    { "name": "Tiki", "url": "https://tiki.vn" }
+    { "name": "VnExpress", "url": "https://vnexpress.net", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/vnexpress.net.png" },
+    { "name": "Tuoi Tre", "url": "https://tuoitre.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/tuoitre.vn.png" },
+    { "name": "Shopee", "url": "https://shopee.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/shopee.vn.png" },
+    { "name": "Tiki", "url": "https://tiki.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/tiki.vn.png" }
   ],
   "recommended": {
-    "name": "CafeF",
-    "url": "https://cafef.vn"
+    "name": "Gửi phản hồi",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQqDvqpe44_arRSYczfufUZGNg0tdNvl4Nk8llinDXgBr-cQ/viewform?usp=publish-editor", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/docs.google.com.png"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI",
       "items": [
-        { "name": "ChatGPT", "url": "https://chatgpt.com" },
-        { "name": "Claude", "url": "https://claude.ai" },
-        { "name": "Gemini", "url": "https://gemini.google.com" },
-        { "name": "Copilot", "url": "https://copilot.microsoft.com" },
-        { "name": "Perplexity", "url": "https://www.perplexity.ai" },
-        { "name": "DeepSeek", "url": "https://chat.deepseek.com" },
-        { "name": "Hugging Face", "url": "https://huggingface.co" },
-        { "name": "Qwen", "url": "https://chat.qwen.ai" },
-        { "name": "Kimi", "url": "https://kimi.moonshot.cn" }
+        { "name": "ChatGPT", "url": "https://chatgpt.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chatgpt.com.png" },
+        { "name": "Claude", "url": "https://claude.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/claude.ai.png" },
+        { "name": "Gemini", "url": "https://gemini.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/gemini.google.com.png" },
+        { "name": "Copilot", "url": "https://copilot.microsoft.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/copilot.microsoft.com.png" },
+        { "name": "Perplexity", "url": "https://www.perplexity.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.perplexity.ai.png" },
+        { "name": "DeepSeek", "url": "https://chat.deepseek.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chat.deepseek.com.png" },
+        { "name": "Hugging Face", "url": "https://huggingface.co", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/huggingface.co.png" },
+        { "name": "Qwen", "url": "https://chat.qwen.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chat.qwen.ai.png" },
+        { "name": "Kimi", "url": "https://kimi.moonshot.cn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/kimi.moonshot.cn.png" }
       ]
     },
     {
       "id": "news",
       "name": "Tin tức",
       "items": [
-        { "name": "VnExpress", "url": "https://vnexpress.net" },
-        { "name": "Tuoi Tre", "url": "https://tuoitre.vn" },
-        { "name": "Thanh Nien", "url": "https://thanhnien.vn" },
-        { "name": "VietnamNet", "url": "https://vietnamnet.vn" },
-        { "name": "Nhan Dan", "url": "https://nhandan.vn" },
-        { "name": "Znews", "url": "https://znews.vn" },
-        { "name": "Dan Tri", "url": "https://dantri.com.vn" },
-        { "name": "VietNam News", "url": "https://vietnamnews.vn" },
-        { "name": "Bao Moi", "url": "https://baomoi.com" },
-        { "name": "Kenh14", "url": "https://kenh14.vn" }
+        { "name": "VnExpress", "url": "https://vnexpress.net", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/vnexpress.net.png" },
+        { "name": "Tuoi Tre", "url": "https://tuoitre.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/tuoitre.vn.png" },
+        { "name": "Thanh Nien", "url": "https://thanhnien.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/thanhnien.vn.png" },
+        { "name": "VietnamNet", "url": "https://vietnamnet.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/vietnamnet.vn.png" },
+        { "name": "Nhan Dan", "url": "https://nhandan.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/nhandan.vn.png" },
+        { "name": "Znews", "url": "https://znews.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/znews.vn.png" },
+        { "name": "Dan Tri", "url": "https://dantri.com.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/dantri.com.vn.png" },
+        { "name": "VietNam News", "url": "https://vietnamnews.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/vietnamnews.vn.png" },
+        { "name": "Bao Moi", "url": "https://baomoi.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/baomoi.com.png" },
+        { "name": "Kenh14", "url": "https://kenh14.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/kenh14.vn.png" }
       ]
     },
     {
       "id": "shopping",
       "name": "Mua sắm",
       "items": [
-        { "name": "Shopee", "url": "https://shopee.vn" },
-        { "name": "Lazada", "url": "https://www.lazada.vn" },
-        { "name": "Tiki", "url": "https://tiki.vn" },
-        { "name": "Sendo", "url": "https://www.sendo.vn" },
-        { "name": "CellphoneS", "url": "https://cellphones.com.vn" },
-        { "name": "FPT Shop", "url": "https://fptshop.com.vn" },
-        { "name": "Thegioididong", "url": "https://www.thegioididong.com" },
-        { "name": "Bach Hoa Xanh", "url": "https://www.bachhoaxanh.com" },
-        { "name": "Dien May Xanh", "url": "https://www.dienmayxanh.com" },
-        { "name": "Nguyen Kim", "url": "https://www.nguyenkim.com" }
+        { "name": "Shopee", "url": "https://shopee.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/shopee.vn.png" },
+        { "name": "Lazada", "url": "https://www.lazada.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.lazada.vn.png" },
+        { "name": "Tiki", "url": "https://tiki.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/tiki.vn.png" },
+        { "name": "Sendo", "url": "https://www.sendo.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.sendo.vn.png" },
+        { "name": "CellphoneS", "url": "https://cellphones.com.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/cellphones.com.vn.png" },
+        { "name": "FPT Shop", "url": "https://fptshop.com.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/fptshop.com.vn.png" },
+        { "name": "Thegioididong", "url": "https://www.thegioididong.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.thegioididong.com.png" },
+        { "name": "Bach Hoa Xanh", "url": "https://www.bachhoaxanh.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bachhoaxanh.com.png" },
+        { "name": "Dien May Xanh", "url": "https://www.dienmayxanh.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.dienmayxanh.com.png" },
+        { "name": "Nguyen Kim", "url": "https://www.nguyenkim.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.nguyenkim.com.png" }
       ]
     },
     {
       "id": "finance",
       "name": "Tài chính",
       "items": [
-        { "name": "CafeF", "url": "https://cafef.vn" },
-        { "name": "Vietstock", "url": "https://vietstock.vn" },
-        { "name": "VnEconomy", "url": "https://vneconomy.vn" },
-        { "name": "SSI", "url": "https://www.ssi.com.vn" },
-        { "name": "Vietcombank", "url": "https://www.vietcombank.com.vn" },
-        { "name": "BIDV", "url": "https://www.bidv.com.vn" },
-        { "name": "HOSE", "url": "https://www.hsx.vn" },
-        { "name": "VNDirect", "url": "https://www.vndirect.com.vn" },
-        { "name": "FireAnt", "url": "https://fireant.vn" },
-        { "name": "Investing.com", "url": "https://www.investing.com" }
+        { "name": "CafeF", "url": "https://cafef.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/cafef.vn.png" },
+        { "name": "Vietstock", "url": "https://vietstock.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/vietstock.vn.png" },
+        { "name": "VnEconomy", "url": "https://vneconomy.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/vneconomy.vn.png" },
+        { "name": "SSI", "url": "https://www.ssi.com.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.ssi.com.vn.png" },
+        { "name": "Vietcombank", "url": "https://www.vietcombank.com.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.vietcombank.com.vn.png" },
+        { "name": "BIDV", "url": "https://www.bidv.com.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bidv.com.vn.png" },
+        { "name": "HOSE", "url": "https://www.hsx.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.hsx.vn.png" },
+        { "name": "VNDirect", "url": "https://www.vndirect.com.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.vndirect.com.vn.png" },
+        { "name": "FireAnt", "url": "https://fireant.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/fireant.vn.png" },
+        { "name": "Investing.com", "url": "https://www.investing.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.investing.com.png" }
       ]
     },
     {
       "id": "learn",
       "name": "Học tập",
       "items": [
-        { "name": "Wikipedia", "url": "https://vi.wikipedia.org" },
-        { "name": "VietJack", "url": "https://www.vietjack.com" },
-        { "name": "Hocmai", "url": "https://hocmai.vn" },
-        { "name": "Duolingo", "url": "https://www.duolingo.com" },
-        { "name": "FPT Education", "url": "https://fpt.edu.vn" },
-        { "name": "Khan Academy", "url": "https://www.khanacademy.org" },
-        { "name": "Coursera", "url": "https://www.coursera.org" },
-        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org" },
-        { "name": "MDN", "url": "https://developer.mozilla.org" },
-        { "name": "GitHub", "url": "https://github.com" },
-        { "name": "Stack Overflow", "url": "https://stackoverflow.com" }
+        { "name": "Wikipedia", "url": "https://vi.wikipedia.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/vi.wikipedia.org.png" },
+        { "name": "VietJack", "url": "https://www.vietjack.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.vietjack.com.png" },
+        { "name": "Hocmai", "url": "https://hocmai.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/hocmai.vn.png" },
+        { "name": "Duolingo", "url": "https://www.duolingo.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.duolingo.com.png" },
+        { "name": "FPT Education", "url": "https://fpt.edu.vn", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/fpt.edu.vn.png" },
+        { "name": "Khan Academy", "url": "https://www.khanacademy.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.khanacademy.org.png" },
+        { "name": "Coursera", "url": "https://www.coursera.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.coursera.org.png" },
+        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.freecodecamp.org.png" },
+        { "name": "MDN", "url": "https://developer.mozilla.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/developer.mozilla.org.png" },
+        { "name": "GitHub", "url": "https://github.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/github.com.png" },
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/stackoverflow.com.png" }
       ]
     }
   ]

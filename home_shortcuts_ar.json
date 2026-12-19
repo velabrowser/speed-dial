@@ -2,93 +2,93 @@
   "schemaVersion": 2,
   "locale": "ar",
   "speedDial": [
-    { "name": "الجزيرة", "url": "https://www.aljazeera.net" },
-    { "name": "العربية", "url": "https://www.alarabiya.net" },
-    { "name": "نون", "url": "https://www.noon.com" },
-    { "name": "جرير", "url": "https://www.jarir.com" }
+    { "name": "الجزيرة", "url": "https://www.aljazeera.net", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.aljazeera.net.png" },
+    { "name": "العربية", "url": "https://www.alarabiya.net", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.alarabiya.net.png" },
+    { "name": "نون", "url": "https://www.noon.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.noon.com.png" },
+    { "name": "جرير", "url": "https://www.jarir.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.jarir.com.png" }
   ],
   "recommended": {
-    "name": "اليوم السابع",
-    "url": "https://www.youm7.com"
+    "name": "أرسل ملاحظاتك",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQqDvqpe44_arRSYczfufUZGNg0tdNvl4Nk8llinDXgBr-cQ/viewform?usp=publish-editor", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/docs.google.com.png"
   },
   "categories": [
     {
       "id": "ai",
       "name": "الذكاء الاصطناعي",
       "items": [
-        { "name": "ChatGPT", "url": "https://chatgpt.com" },
-        { "name": "Claude", "url": "https://claude.ai" },
-        { "name": "Gemini", "url": "https://gemini.google.com" },
-        { "name": "Copilot", "url": "https://copilot.microsoft.com" },
-        { "name": "Perplexity", "url": "https://www.perplexity.ai" },
-        { "name": "DeepSeek", "url": "https://chat.deepseek.com" },
-        { "name": "Hugging Face", "url": "https://huggingface.co" },
-        { "name": "Grok", "url": "https://grok.com" },
-        { "name": "Mistral", "url": "https://mistral.ai" }
+        { "name": "ChatGPT", "url": "https://chatgpt.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chatgpt.com.png" },
+        { "name": "Claude", "url": "https://claude.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/claude.ai.png" },
+        { "name": "Gemini", "url": "https://gemini.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/gemini.google.com.png" },
+        { "name": "Copilot", "url": "https://copilot.microsoft.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/copilot.microsoft.com.png" },
+        { "name": "Perplexity", "url": "https://www.perplexity.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.perplexity.ai.png" },
+        { "name": "DeepSeek", "url": "https://chat.deepseek.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chat.deepseek.com.png" },
+        { "name": "Hugging Face", "url": "https://huggingface.co", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/huggingface.co.png" },
+        { "name": "Grok", "url": "https://grok.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/grok.com.png" },
+        { "name": "Mistral", "url": "https://mistral.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/mistral.ai.png" }
       ]
     },
     {
       "id": "news",
       "name": "الأخبار",
       "items": [
-        { "name": "الجزيرة", "url": "https://www.aljazeera.net" },
-        { "name": "BBC عربي", "url": "https://www.bbc.com/arabic" },
-        { "name": "العربية", "url": "https://www.alarabiya.net" },
-        { "name": "اليوم السابع", "url": "https://www.youm7.com" },
-        { "name": "عرب نيوز", "url": "https://www.arabnews.com" },
-        { "name": "سكاي نيوز عربية", "url": "https://www.skynewsarabia.com" },
-        { "name": "CNN بالعربية", "url": "https://arabic.cnn.com" },
-        { "name": "الشرق الأوسط", "url": "https://aawsat.com" },
-        { "name": "الرياض", "url": "https://www.alriyadh.com" },
-        { "name": "عربي 21", "url": "https://arabi21.com" }
+        { "name": "الجزيرة", "url": "https://www.aljazeera.net", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.aljazeera.net.png" },
+        { "name": "BBC عربي", "url": "https://www.bbc.com/arabic", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bbc.com.png" },
+        { "name": "العربية", "url": "https://www.alarabiya.net", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.alarabiya.net.png" },
+        { "name": "اليوم السابع", "url": "https://www.youm7.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.youm7.com.png" },
+        { "name": "عرب نيوز", "url": "https://www.arabnews.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.arabnews.com.png" },
+        { "name": "سكاي نيوز عربية", "url": "https://www.skynewsarabia.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.skynewsarabia.com.png" },
+        { "name": "CNN بالعربية", "url": "https://arabic.cnn.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/arabic.cnn.com.png" },
+        { "name": "الشرق الأوسط", "url": "https://aawsat.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/aawsat.com.png" },
+        { "name": "الرياض", "url": "https://www.alriyadh.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.alriyadh.com.png" },
+        { "name": "عربي 21", "url": "https://arabi21.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/arabi21.com.png" }
       ]
     },
     {
       "id": "shopping",
       "name": "التسوق",
       "items": [
-        { "name": "أمازون", "url": "https://www.amazon.ae" },
-        { "name": "نون", "url": "https://www.noon.com" },
-        { "name": "جوميا", "url": "https://www.jumia.com" },
-        { "name": "نمشي", "url": "https://www.namshi.com" },
-        { "name": "شي إن", "url": "https://www.shein.com" },
-        { "name": "علي إكسبريس", "url": "https://www.aliexpress.com" },
-        { "name": "إيباي", "url": "https://www.ebay.com" },
-        { "name": "زارا", "url": "https://www.zara.com" },
-        { "name": "أوناس", "url": "https://www.ounass.com" },
-        { "name": "إكسترا", "url": "https://www.extra.com" }
+        { "name": "أمازون", "url": "https://www.amazon.ae", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.amazon.ae.png" },
+        { "name": "نون", "url": "https://www.noon.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.noon.com.png" },
+        { "name": "جوميا", "url": "https://www.jumia.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.jumia.com.png" },
+        { "name": "نمشي", "url": "https://www.namshi.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.namshi.com.png" },
+        { "name": "شي إن", "url": "https://www.shein.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.shein.com.png" },
+        { "name": "علي إكسبريس", "url": "https://www.aliexpress.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.aliexpress.com.png" },
+        { "name": "إيباي", "url": "https://www.ebay.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.ebay.com.png" },
+        { "name": "زارا", "url": "https://www.zara.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.zara.com.png" },
+        { "name": "أوناس", "url": "https://www.ounass.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.ounass.com.png" },
+        { "name": "إكسترا", "url": "https://www.extra.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.extra.com.png" }
       ]
     },
     {
       "id": "finance",
       "name": "المال والأعمال",
       "items": [
-        { "name": "أرقام", "url": "https://www.argaam.com" },
-        { "name": "مباشر", "url": "https://www.mubasher.info" },
-        { "name": "إنفستنغ", "url": "https://sa.investing.com" },
-        { "name": "تداول", "url": "https://www.saudiexchange.sa" },
-        { "name": "سوق دبي المالي", "url": "https://www.dfm.ae" },
-        { "name": "بورصة قطر", "url": "https://www.qe.com.qa" },
-        { "name": "TradingView", "url": "https://www.tradingview.com" },
-        { "name": "CoinMarketCap", "url": "https://coinmarketcap.com" },
-        { "name": "البنك المركزي السعودي", "url": "https://www.sama.gov.sa" }
+        { "name": "أرقام", "url": "https://www.argaam.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.argaam.com.png" },
+        { "name": "مباشر", "url": "https://www.mubasher.info", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.mubasher.info.png" },
+        { "name": "إنفستنغ", "url": "https://sa.investing.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/sa.investing.com.png" },
+        { "name": "تداول", "url": "https://www.saudiexchange.sa", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.saudiexchange.sa.png" },
+        { "name": "سوق دبي المالي", "url": "https://www.dfm.ae", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.dfm.ae.png" },
+        { "name": "بورصة قطر", "url": "https://www.qe.com.qa", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.qe.com.qa.png" },
+        { "name": "TradingView", "url": "https://www.tradingview.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tradingview.com.png" },
+        { "name": "CoinMarketCap", "url": "https://coinmarketcap.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/coinmarketcap.com.png" },
+        { "name": "البنك المركزي السعودي", "url": "https://www.sama.gov.sa", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.sama.gov.sa.png" }
       ]
     },
     {
       "id": "learn",
       "name": "التعلم",
       "items": [
-        { "name": "ويكيبيديا", "url": "https://ar.wikipedia.org" },
-        { "name": "موضوع", "url": "https://mawdoo3.com" },
-        { "name": "إدراك", "url": "https://www.edraak.org" },
-        { "name": "رواق", "url": "https://www.rwaq.org" },
-        { "name": "كورسيرا", "url": "https://www.coursera.org" },
-        { "name": "خان أكاديمي", "url": "https://ar.khanacademy.org" },
-        { "name": "يوديمي", "url": "https://www.udemy.com" },
-        { "name": "نفهم", "url": "https://www.nafham.com" },
-        { "name": "المدرسة", "url": "https://www.almadrasah.com" },
-        { "name": "Stack Overflow", "url": "https://stackoverflow.com" },
-        { "name": "MDN", "url": "https://developer.mozilla.org" }
+        { "name": "ويكيبيديا", "url": "https://ar.wikipedia.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/ar.wikipedia.org.png" },
+        { "name": "موضوع", "url": "https://mawdoo3.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/mawdoo3.com.png" },
+        { "name": "إدراك", "url": "https://www.edraak.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.edraak.org.png" },
+        { "name": "رواق", "url": "https://www.rwaq.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.rwaq.org.png" },
+        { "name": "كورسيرا", "url": "https://www.coursera.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.coursera.org.png" },
+        { "name": "خان أكاديمي", "url": "https://ar.khanacademy.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/ar.khanacademy.org.png" },
+        { "name": "يوديمي", "url": "https://www.udemy.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.udemy.com.png" },
+        { "name": "نفهم", "url": "https://www.nafham.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.nafham.com.png" },
+        { "name": "المدرسة", "url": "https://www.almadrasah.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.almadrasah.com.png" },
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/stackoverflow.com.png" },
+        { "name": "MDN", "url": "https://developer.mozilla.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/developer.mozilla.org.png" }
       ]
     }
   ]

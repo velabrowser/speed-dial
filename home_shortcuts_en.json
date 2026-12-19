@@ -2,86 +2,86 @@
   "schemaVersion": 2,
   "locale": "en",
   "speedDial": [
-    { "name": "YouTube", "url": "https://www.youtube.com" },
-    { "name": "Facebook", "url": "https://www.facebook.com" },
-    { "name": "ChatGPT", "url": "https://chatgpt.com" },
-    { "name": "X", "url": "https://x.com" }
+    { "name": "YouTube", "url": "https://www.youtube.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.youtube.com.png" },
+    { "name": "Facebook", "url": "https://www.facebook.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.facebook.com.png" },
+    { "name": "ChatGPT", "url": "https://chatgpt.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chatgpt.com.png" },
+    { "name": "X", "url": "https://x.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/x.com.png" }
   ],
   "recommended": {
-    "name": "Dailymotion",
-    "url": "https://dailymotion.com"
+    "name": "Send feedback",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQqDvqpe44_arRSYczfufUZGNg0tdNvl4Nk8llinDXgBr-cQ/viewform?usp=publish-editor", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/docs.google.com.png"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI",
       "items": [
-        { "name": "ChatGPT", "url": "https://chatgpt.com" },
-        { "name": "Claude", "url": "https://claude.ai" },
-        { "name": "Gemini", "url": "https://gemini.google.com" },
-        { "name": "Copilot", "url": "https://copilot.microsoft.com" },
-        { "name": "Perplexity", "url": "https://www.perplexity.ai" },
-        { "name": "Grok", "url": "https://grok.com" },
-        { "name": "DeepSeek", "url": "https://chat.deepseek.com" },
-        { "name": "Hugging Face", "url": "https://huggingface.co" }
+        { "name": "ChatGPT", "url": "https://chatgpt.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chatgpt.com.png" },
+        { "name": "Claude", "url": "https://claude.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/claude.ai.png" },
+        { "name": "Gemini", "url": "https://gemini.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/gemini.google.com.png" },
+        { "name": "Copilot", "url": "https://copilot.microsoft.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/copilot.microsoft.com.png" },
+        { "name": "Perplexity", "url": "https://www.perplexity.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.perplexity.ai.png" },
+        { "name": "Grok", "url": "https://grok.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/grok.com.png" },
+        { "name": "DeepSeek", "url": "https://chat.deepseek.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chat.deepseek.com.png" },
+        { "name": "Hugging Face", "url": "https://huggingface.co", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/huggingface.co.png" }
       ]
     },
     {
       "id": "news",
       "name": "News",
       "items": [
-        { "name": "Google News", "url": "https://news.google.com" },
-        { "name": "BBC", "url": "https://www.bbc.com" },
-        { "name": "CNN", "url": "https://www.cnn.com" },
-        { "name": "Reuters", "url": "https://www.reuters.com" },
-        { "name": "The Guardian", "url": "https://www.theguardian.com" },
-        { "name": "AP News", "url": "https://apnews.com" },
-        { "name": "NYTimes", "url": "https://www.nytimes.com" },
-        { "name": "Bloomberg", "url": "https://www.bloomberg.com" }
+        { "name": "Google News", "url": "https://news.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/news.google.com.png" },
+        { "name": "BBC", "url": "https://www.bbc.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bbc.com.png" },
+        { "name": "CNN", "url": "https://www.cnn.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.cnn.com.png" },
+        { "name": "Reuters", "url": "https://www.reuters.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.reuters.com.png" },
+        { "name": "The Guardian", "url": "https://www.theguardian.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.theguardian.com.png" },
+        { "name": "AP News", "url": "https://apnews.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/apnews.com.png" },
+        { "name": "NYTimes", "url": "https://www.nytimes.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.nytimes.com.png" },
+        { "name": "Bloomberg", "url": "https://www.bloomberg.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bloomberg.com.png" }
       ]
     },
     {
       "id": "shopping",
       "name": "Shopping",
       "items": [
-        { "name": "Amazon", "url": "https://www.amazon.com" },
-        { "name": "eBay", "url": "https://www.ebay.com" },
-        { "name": "Etsy", "url": "https://www.etsy.com" },
-        { "name": "AliExpress", "url": "https://www.aliexpress.com" },
-        { "name": "Temu", "url": "https://www.temu.com" },
-        { "name": "Walmart", "url": "https://www.walmart.com" },
-        { "name": "Best Buy", "url": "https://www.bestbuy.com" },
-        { "name": "Target", "url": "https://www.target.com" }
+        { "name": "Amazon", "url": "https://www.amazon.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.amazon.com.png" },
+        { "name": "eBay", "url": "https://www.ebay.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.ebay.com.png" },
+        { "name": "Etsy", "url": "https://www.etsy.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.etsy.com.png" },
+        { "name": "AliExpress", "url": "https://www.aliexpress.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.aliexpress.com.png" },
+        { "name": "Temu", "url": "https://www.temu.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.temu.com.png" },
+        { "name": "Walmart", "url": "https://www.walmart.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.walmart.com.png" },
+        { "name": "Best Buy", "url": "https://www.bestbuy.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bestbuy.com.png" },
+        { "name": "Target", "url": "https://www.target.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.target.com.png" }
       ]
     },
     {
       "id": "finance",
       "name": "Finance",
       "items": [
-        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com" },
-        { "name": "Bloomberg", "url": "https://www.bloomberg.com" },
-        { "name": "CNBC", "url": "https://www.cnbc.com" },
-        { "name": "Investing.com", "url": "https://www.investing.com" },
-        { "name": "TradingView", "url": "https://www.tradingview.com" },
-        { "name": "CoinMarketCap", "url": "https://coinmarketcap.com" },
-        { "name": "CoinGecko", "url": "https://www.coingecko.com" },
-        { "name": "Google Finance", "url": "https://www.google.com/finance" }
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/finance.yahoo.com.png" },
+        { "name": "Bloomberg", "url": "https://www.bloomberg.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bloomberg.com.png" },
+        { "name": "CNBC", "url": "https://www.cnbc.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.cnbc.com.png" },
+        { "name": "Investing.com", "url": "https://www.investing.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.investing.com.png" },
+        { "name": "TradingView", "url": "https://www.tradingview.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.tradingview.com.png" },
+        { "name": "CoinMarketCap", "url": "https://coinmarketcap.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/coinmarketcap.com.png" },
+        { "name": "CoinGecko", "url": "https://www.coingecko.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.coingecko.com.png" },
+        { "name": "Google Finance", "url": "https://www.google.com/finance", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.google.com.png" }
       ]
     },
     {
       "id": "learn",
       "name": "Learn",
       "items": [
-        { "name": "Wikipedia", "url": "https://wikipedia.org" },
-        { "name": "Coursera", "url": "https://coursera.org" },
-        { "name": "Khan", "url": "https://khanacademy.org" },
-        { "name": "MDN", "url": "https://developer.mozilla.org" },
-        { "name": "W3Schools", "url": "https://w3schools.com" },
-        { "name": "edX", "url": "https://edx.org" },
-        { "name": "MIT OpenCourse", "url": "https://ocw.mit.edu" },
-        { "name": "Stack Overflow", "url": "https://stackoverflow.com" },
-        { "name": "freeCodeCamp", "url": "https://freecodecamp.org" },
-        { "name": "Google Scholar", "url": "https://scholar.google.com" }
+        { "name": "Wikipedia", "url": "https://wikipedia.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/wikipedia.org.png" },
+        { "name": "Coursera", "url": "https://coursera.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/coursera.org.png" },
+        { "name": "Khan", "url": "https://khanacademy.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/khanacademy.org.png" },
+        { "name": "MDN", "url": "https://developer.mozilla.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/developer.mozilla.org.png" },
+        { "name": "W3Schools", "url": "https://w3schools.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/w3schools.com.png" },
+        { "name": "edX", "url": "https://edx.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/edx.org.png" },
+        { "name": "MIT OpenCourse", "url": "https://ocw.mit.edu", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/ocw.mit.edu.png" },
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/stackoverflow.com.png" },
+        { "name": "freeCodeCamp", "url": "https://freecodecamp.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/freecodecamp.org.png" },
+        { "name": "Google Scholar", "url": "https://scholar.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/scholar.google.com.png" }
       ]
     }
   ]

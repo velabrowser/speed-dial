@@ -2,93 +2,93 @@
   "schemaVersion": 2,
   "locale": "ja",
   "speedDial": [
-    { "name": "Yahoo! JAPAN", "url": "https://www.yahoo.co.jp" },
-    { "name": "Amazon", "url": "https://www.amazon.co.jp" },
-    { "name": "Rakuten", "url": "https://www.rakuten.co.jp" },
-    { "name": "価格.com", "url": "https://kakaku.com" }
+    { "name": "Yahoo! JAPAN", "url": "https://www.yahoo.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.yahoo.co.jp.png" },
+    { "name": "Amazon", "url": "https://www.amazon.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.amazon.co.jp.png" },
+    { "name": "Rakuten", "url": "https://www.rakuten.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.rakuten.co.jp.png" },
+    { "name": "価格.com", "url": "https://kakaku.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/kakaku.com.png" }
   ],
   "recommended": {
-    "name": "Niconico",
-    "url": "https://www.nicovideo.jp"
+    "name": "フィードバックを送る",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQqDvqpe44_arRSYczfufUZGNg0tdNvl4Nk8llinDXgBr-cQ/viewform?usp=publish-editor", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/docs.google.com.png"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI",
       "items": [
-        { "name": "ChatGPT", "url": "https://chatgpt.com" },
-        { "name": "Claude", "url": "https://claude.ai" },
-        { "name": "Gemini", "url": "https://gemini.google.com" },
-        { "name": "Copilot", "url": "https://copilot.microsoft.com" },
-        { "name": "Perplexity", "url": "https://www.perplexity.ai" },
-        { "name": "DeepSeek", "url": "https://chat.deepseek.com" },
-        { "name": "Hugging Face", "url": "https://huggingface.co" },
-        { "name": "Grok", "url": "https://grok.com" },
-        { "name": "NotebookLM", "url": "https://notebooklm.google.com" }
+        { "name": "ChatGPT", "url": "https://chatgpt.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chatgpt.com.png" },
+        { "name": "Claude", "url": "https://claude.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/claude.ai.png" },
+        { "name": "Gemini", "url": "https://gemini.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/gemini.google.com.png" },
+        { "name": "Copilot", "url": "https://copilot.microsoft.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/copilot.microsoft.com.png" },
+        { "name": "Perplexity", "url": "https://www.perplexity.ai", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.perplexity.ai.png" },
+        { "name": "DeepSeek", "url": "https://chat.deepseek.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/chat.deepseek.com.png" },
+        { "name": "Hugging Face", "url": "https://huggingface.co", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/huggingface.co.png" },
+        { "name": "Grok", "url": "https://grok.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/grok.com.png" },
+        { "name": "NotebookLM", "url": "https://notebooklm.google.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/notebooklm.google.com.png" }
       ]
     },
     {
       "id": "news",
       "name": "ニュース",
       "items": [
-        { "name": "NHK", "url": "https://www.nhk.or.jp" },
-        { "name": "Yahoo! JAPAN ニュース", "url": "https://news.yahoo.co.jp" },
-        { "name": "朝日新聞", "url": "https://www.asahi.com" },
-        { "name": "毎日新聞", "url": "https://mainichi.jp" },
-        { "name": "日本経済新聞", "url": "https://www.nikkei.com" },
-        { "name": "ITmedia", "url": "https://www.itmedia.co.jp" },
-        { "name": "産経新聞", "url": "https://www.sankei.com" },
-        { "name": "読売新聞", "url": "https://www.yomiuri.co.jp" },
-        { "name": "東洋経済オンライン", "url": "https://toyokeizai.net" },
-        { "name": "日テレNEWS", "url": "https://news.ntv.co.jp" }
+        { "name": "NHK", "url": "https://www.nhk.or.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.nhk.or.jp.png" },
+        { "name": "Yahoo! JAPAN ニュース", "url": "https://news.yahoo.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/news.yahoo.co.jp.png" },
+        { "name": "朝日新聞", "url": "https://www.asahi.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.asahi.com.png" },
+        { "name": "毎日新聞", "url": "https://mainichi.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/mainichi.jp.png" },
+        { "name": "日本経済新聞", "url": "https://www.nikkei.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.nikkei.com.png" },
+        { "name": "ITmedia", "url": "https://www.itmedia.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.itmedia.co.jp.png" },
+        { "name": "産経新聞", "url": "https://www.sankei.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.sankei.com.png" },
+        { "name": "読売新聞", "url": "https://www.yomiuri.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.yomiuri.co.jp.png" },
+        { "name": "東洋経済オンライン", "url": "https://toyokeizai.net", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/toyokeizai.net.png" },
+        { "name": "日テレNEWS", "url": "https://news.ntv.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/news.ntv.co.jp.png" }
       ]
     },
     {
       "id": "shopping",
       "name": "ショッピング",
       "items": [
-        { "name": "Amazon", "url": "https://www.amazon.co.jp" },
-        { "name": "楽天市場", "url": "https://www.rakuten.co.jp" },
-        { "name": "Yahoo!ショッピング", "url": "https://shopping.yahoo.co.jp" },
-        { "name": "メルカリ", "url": "https://jp.mercari.com" },
-        { "name": "ZOZOTOWN", "url": "https://zozo.jp" },
-        { "name": "ヨドバシ.com", "url": "https://www.yodobashi.com" },
-        { "name": "ビックカメラ", "url": "https://www.biccamera.com" },
-        { "name": "価格.com", "url": "https://kakaku.com" },
-        { "name": "ニトリ", "url": "https://www.nitori-net.jp" },
-        { "name": "ドン・キホーテ", "url": "https://www.donki.com" }
+        { "name": "Amazon", "url": "https://www.amazon.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.amazon.co.jp.png" },
+        { "name": "楽天市場", "url": "https://www.rakuten.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.rakuten.co.jp.png" },
+        { "name": "Yahoo!ショッピング", "url": "https://shopping.yahoo.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/shopping.yahoo.co.jp.png" },
+        { "name": "メルカリ", "url": "https://jp.mercari.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/jp.mercari.com.png" },
+        { "name": "ZOZOTOWN", "url": "https://zozo.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/zozo.jp.png" },
+        { "name": "ヨドバシ.com", "url": "https://www.yodobashi.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.yodobashi.com.png" },
+        { "name": "ビックカメラ", "url": "https://www.biccamera.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.biccamera.com.png" },
+        { "name": "価格.com", "url": "https://kakaku.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/kakaku.com.png" },
+        { "name": "ニトリ", "url": "https://www.nitori-net.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.nitori-net.jp.png" },
+        { "name": "ドン・キホーテ", "url": "https://www.donki.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.donki.com.png" }
       ]
     },
     {
       "id": "finance",
       "name": "ファイナンス",
       "items": [
-        { "name": "Yahoo!ファイナンス", "url": "https://finance.yahoo.co.jp" },
-        { "name": "日本経済新聞", "url": "https://www.nikkei.com" },
-        { "name": "みんかぶ", "url": "https://minkabu.jp" },
-        { "name": "SBI証券", "url": "https://www.sbisec.co.jp" },
-        { "name": "楽天証券", "url": "https://www.rakuten-sec.co.jp" },
-        { "name": "マネックス証券", "url": "https://www.monex.co.jp" },
-        { "name": "松井証券", "url": "https://www.matsui.co.jp" },
-        { "name": "日本取引所グループ", "url": "https://www.jpx.co.jp" },
-        { "name": "Bloomberg Japan", "url": "https://www.bloomberg.co.jp" },
-        { "name": "マネーフォワード", "url": "https://moneyforward.com" }
+        { "name": "Yahoo!ファイナンス", "url": "https://finance.yahoo.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/finance.yahoo.co.jp.png" },
+        { "name": "日本経済新聞", "url": "https://www.nikkei.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.nikkei.com.png" },
+        { "name": "みんかぶ", "url": "https://minkabu.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/minkabu.jp.png" },
+        { "name": "SBI証券", "url": "https://www.sbisec.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.sbisec.co.jp.png" },
+        { "name": "楽天証券", "url": "https://www.rakuten-sec.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.rakuten-sec.co.jp.png" },
+        { "name": "マネックス証券", "url": "https://www.monex.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.monex.co.jp.png" },
+        { "name": "松井証券", "url": "https://www.matsui.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.matsui.co.jp.png" },
+        { "name": "日本取引所グループ", "url": "https://www.jpx.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.jpx.co.jp.png" },
+        { "name": "Bloomberg Japan", "url": "https://www.bloomberg.co.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.bloomberg.co.jp.png" },
+        { "name": "マネーフォワード", "url": "https://moneyforward.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/moneyforward.com.png" }
       ]
     },
     {
       "id": "learn",
       "name": "学び",
       "items": [
-        { "name": "Wikipedia", "url": "https://ja.wikipedia.org" },
-        { "name": "NHK Easy", "url": "https://www3.nhk.or.jp/news/easy/" },
-        { "name": "Coursera", "url": "https://www.coursera.org" },
-        { "name": "Qiita", "url": "https://qiita.com" },
-        { "name": "Zenn", "url": "https://zenn.dev" },
-        { "name": "ドットインストール", "url": "https://dotinstall.com" },
-        { "name": "Schoo", "url": "https://schoo.jp" },
-        { "name": "MDN", "url": "https://developer.mozilla.org" },
-        { "name": "Stack Overflow", "url": "https://stackoverflow.com" },
-        { "name": "GitHub", "url": "https://github.com" }
+        { "name": "Wikipedia", "url": "https://ja.wikipedia.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/ja.wikipedia.org.png" },
+        { "name": "NHK Easy", "url": "https://www3.nhk.or.jp/news/easy/", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www3.nhk.or.jp.png" },
+        { "name": "Coursera", "url": "https://www.coursera.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/www.coursera.org.png" },
+        { "name": "Qiita", "url": "https://qiita.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/qiita.com.png" },
+        { "name": "Zenn", "url": "https://zenn.dev", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/zenn.dev.png" },
+        { "name": "ドットインストール", "url": "https://dotinstall.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/dotinstall.com.png" },
+        { "name": "Schoo", "url": "https://schoo.jp", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/schoo.jp.png" },
+        { "name": "MDN", "url": "https://developer.mozilla.org", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/developer.mozilla.org.png" },
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/stackoverflow.com.png" },
+        { "name": "GitHub", "url": "https://github.com", "icon": "https://raw.githubusercontent.com/velabrowser/speed-dial/main/icons/github.com.png" }
       ]
     }
   ]
